@@ -4,11 +4,11 @@ A loan EMI calculator built with React, TypeScript and Vite. Enter the loan amou
 
 ## Live demo
 
-https://project.pages.dev
+https://loan-emi-calculator.emi-calculator.workers.dev/
 
 ## Screenshot
 
-![Loan EMI Calculator](screenshot.png)
+![Loan EMI Calculator](emi_calculator.png)
 
 ## Getting started
 
